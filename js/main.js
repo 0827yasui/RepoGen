@@ -13,7 +13,7 @@ const state = {
 };
 
 const options = {
-    event: ["Haru", "Kosen", "DRC", "Other"],
+    event: ["Haru", "Kosen", "DRC", "Club", "Other"],
     team: ["なし", "Other"],
     target: ["STM", "ROS", "Arduino", "Foxglove", "Other"]
 };
