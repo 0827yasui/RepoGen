@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repository Name Generator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Repository Name Generator</h1>
+            <p>Robocon Project Naming Tool</p>
+        </header>
+
+        <section class="generator">
+            <h2>Repository Name</h2>
+
+            <div class="name-parts">
+                <button class="name-part" data-field="year">2027</button>
+                <span>_</span>
+                <button class="name-part" data-field="event">Haru</button>
+                <span>_</span>
+                <button class="name-part fixed-part">Robocon</button>
+                <span id="team-separator">_</span>
+                <button class="name-part" data-field="team">Team01</button>
+                <span>_</span>
+                <button class="name-part" data-field="target">STM</button>
+            </div>
+
+            <div id="editor" class="editor hidden">
+                <h3 id="editor-title">Select</h3>
+                <div id="options" class="options"></div>
+                <div id="custom-area" class="custom-area hidden">
+                    <input
+                        type="text"
+                        id="custom-input"
+                        placeholder="好きな名前を入力"
+                    >
+                    <button id="custom-confirm">決定</button>
+                </div>
+                <button id="editor-close" class="close-button">
+                    閉じる
+                </button>
+            </div>
+        </section>
+
+        <section class="result">
+            <h2>Generated Name</h2>
+            <div class="result-area">
+                <input
+                    type="text"
+                    id="result"
+                    readonly
+                    aria-label="生成されたリポジトリ名"
+                >
+                <button id="copy-button">Copy</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

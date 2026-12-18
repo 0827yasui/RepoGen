@@ -1,0 +1,184 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 16px;
+    background: #f4f6f8;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #777;
+    font-size: 14px;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+.name-parts {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 18px;
+    background: #f1f3f5;
+    border-radius: 10px;
+}
+
+.name-part {
+    padding: 9px 11px;
+    border: 1px solid #d0d7de;
+    border-radius: 7px;
+    background: #fff;
+    color: #2563eb;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.name-part:hover {
+    background: #e8f0ff;
+    border-color: #2563eb;
+}
+
+.fixed-part {
+    color: #555;
+    cursor: default;
+}
+
+.editor {
+    margin-top: 18px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.editor h3 {
+    margin-top: 0;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.option-button {
+    padding: 9px 15px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.option-button:hover {
+    background: #e8f0ff;
+    border-color: #2563eb;
+}
+
+.custom-area {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.custom-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+.custom-area button,
+.close-button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.custom-area button {
+    background: #2563eb;
+    color: #fff;
+}
+
+.close-button {
+    margin-top: 15px;
+    background: #eee;
+}
+
+.hidden {
+    display: none;
+}
+
+.result {
+    margin-top: 35px;
+}
+
+.result-area {
+    display: flex;
+    gap: 10px;
+}
+
+.result-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#copy-button {
+    min-width: 95px;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#copy-button:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .name-parts {
+        gap: 5px;
+        padding: 12px;
+    }
+
+    .name-part {
+        font-size: 14px;
+    }
+}
